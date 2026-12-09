@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Darshana Rajkumar — Computer and Communication Engineering Student at VSB Engineering College | Aspiring Software Developer."
+  />
+  <meta name="theme-color" content="#070d1a" />
+  <title>Darshana Rajkumar | Aspiring Software Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Darshana Rajkumar Home">
+        <span class="brand-monogram">DR</span>
+        <span class="brand-name">Darshana<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact Me</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Learning &amp; Student Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Darshana Rajkumar</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer and Communication Engineering Student <span class="divider-pipe">|</span> Aspiring Software Developer
+          </p>
+
+          <p class="hero-description">
+            I enjoy exploring technology, developing practical projects, and continuously improving my programming and problem-solving skills.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-quick-stats">
+            <div class="stat-chip">
+              <span class="stat-label">CGPA</span>
+              <span class="stat-value">8.54</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-label">Year</span>
+              <span class="stat-value">2nd Year</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-label">Class of</span>
+              <span class="stat-value">2029</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stylish DR Initials Profile Design -->
+        <div class="hero-visual reveal" aria-label="Darshana Rajkumar Initials Emblem">
+          <div class="monogram-card glass-card">
+            <div class="monogram-ring outer-ring" aria-hidden="true"></div>
+            <div class="monogram-ring inner-ring" aria-hidden="true"></div>
+
+            <div class="monogram-core">
+              <span class="monogram-letters">DR</span>
+              <span class="monogram-tag">B.E. CCE &bull; 2029</span>
+            </div>
+
+            <div class="floating-badge badge-top">
+              <span class="badge-dot cyan"></span>
+              <span>Software Dev</span>
+            </div>
+            <div class="floating-badge badge-right">
+              <span class="badge-dot blue"></span>
+              <span>Cybersecurity</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-dot cyan"></span>
+              <span>AI &amp; Web Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT ME -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // Introduction</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <p class="about-lead">
+              I'm Darshana Rajkumar, a second-year Computer and Communication Engineering student at VSB Engineering College. I'm passionate about technology, software development, cybersecurity, and exploring innovative solutions to real-world problems.
+            </p>
+            <p class="about-body">
+              As a beginner building my foundation in computer science and communication systems, I focus on writing clean code, understanding core programming concepts, and turning classroom theory into hands-on mini projects. Every bug I solve and concept I learn brings me closer to becoming a well-rounded engineer.
+            </p>
+
+            <div class="interests-wrapper">
+              <h3 class="interests-heading">Areas of Interest</h3>
+              <div class="interest-tags">
+                <span class="interest-pill">Software Development</span>
+                <span class="interest-pill">Cybersecurity</span>
+                <span class="interest-pill">Artificial Intelligence</span>
+                <span class="interest-pill">Web Development</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h3>Academic Excellence</h3>
+                <p>Maintaining an <strong>8.54 CGPA</strong> in B.E. Computer &amp; Communication Engineering.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h3>Growth Mindset</h3>
+                <p>Honest beginner actively practicing problem-solving, fundamentals, and clean web design.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h3>Security &amp; AI Curiosity</h3>
+                <p>Exploring how secure systems and intelligent software work together in modern tech.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SKILLS & LEARNING ROADMAP -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // Capabilities</span>
+          <h2 class="section-title">Skills &amp; Learning Journey</h2>
+          <p class="section-subtitle">
+            An honest snapshot of my current foundational toolkit and the technologies I am actively learning.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge foundation">Foundation</span>
+              <h3>Programming &amp; Logic</h3>
+            </div>
+            <p class="skill-desc">
+              Building strong fundamentals in structured programming, problem-solving, and object-oriented basics.
+            </p>
+            <ul class="skill-list">
+              <li><span>C Programming</span><span class="level-tag">Beginner</span></li>
+              <li><span>Python Basics</span><span class="level-tag">Beginner</span></li>
+              <li><span>Java / OOP Concepts</span><span class="level-tag">Learning</span></li>
+              <li><span>Data Structures Basics</span><span class="level-tag">Learning</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge web">Web Tech</span>
+              <h3>Web Development</h3>
+            </div>
+            <p class="skill-desc">
+              Creating clean, responsive static websites and learning how interactive frontend interfaces work.
+            </p>
+            <ul class="skill-list">
+              <li><span>HTML5 &amp; Semantic Markup</span><span class="level-tag">Beginner</span></li>
+              <li><span>CSS3 &amp; Responsive Design</span><span class="level-tag">Beginner</span></li>
+              <li><span>JavaScript Basics</span><span class="level-tag">Learning</span></li>
+              <li><span>Git &amp; GitHub Pages</span><span class="level-tag">Beginner</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge explore">Exploring</span>
+              <h3>Cybersecurity &amp; AI</h3>
+            </div>
+            <p class="skill-desc">
+              Developing early curiosity in networking fundamentals, digital security hygiene, and AI concepts.
+            </p>
+            <ul class="skill-list">
+              <li><span>Computer Networks Basics</span><span class="level-tag">Learning</span></li>
+              <li><span>Linux Command Line</span><span class="level-tag">Beginner</span></li>
+              <li><span>Cybersecurity Fundamentals</span><span class="level-tag">Exploring</span></li>
+              <li><span>AI &amp; Prompt Engineering</span><span class="level-tag">Exploring</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // Portfolio Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Practical beginner projects focused on strengthening core programming and web development skills.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M3 10h18M9 4v16" />
+                </svg>
+              </div>
+              <span class="project-type">Web Development</span>
+            </div>
+            <h3 class="project-title">Personal Developer Portfolio</h3>
+            <p class="project-desc">
+              A responsive, dark-navy themed portfolio website designed with subtle glassmorphism, accessible semantics, and smooth scroll animations, hosted on GitHub Pages.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#hero" class="project-link">
+                <span>Live Preview</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="project-type">Cybersecurity Mini-Tool</span>
+            </div>
+            <h3 class="project-title">Password Strength Checker</h3>
+            <p class="project-desc">
+              A beginner-friendly utility that evaluates password entropy, length, and character diversity in real time to promote stronger personal security habits.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Logic</span>
+              <span>Security Basics</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>GitHub Repo</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="project-type">Academic Practice</span>
+            </div>
+            <h3 class="project-title">Student Grade &amp; CGPA Calculator</h3>
+            <p class="project-desc">
+              A clean console and web-based calculator built to compute semester GPA and cumulative CGPA using engineering credit-weight formulas.
+            </p>
+            <div class="project-tags">
+              <span>C / Python</span>
+              <span>Algorithms</span>
+              <span>Problem Solving</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>GitHub Repo</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDUCATION -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-card glass-card reveal">
+          <div class="edu-left">
+            <span class="edu-period">2025 &mdash; 2029 (2nd Year)</span>
+            <h3 class="edu-degree">B.E. Computer and Communication Engineering</h3>
+            <p class="edu-college">VSB Engineering College</p>
+            <p class="edu-notes">
+              Focusing on core computer science, communication networks, programming foundations, and participating in technical learning initiatives.
+            </p>
+          </div>
+          <div class="edu-right">
+            <div class="cgpa-box">
+              <span class="cgpa-label">Current CGPA</span>
+              <span class="cgpa-score">8.54</span>
+              <span class="cgpa-scale">out of 10.0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 // Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            I'd love to connect with fellow students, developers, and mentors to learn and collaborate.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal">
+            <h3>Let's Connect</h3>
+            <p>
+              Whether you have advice for a second-year engineering student, a beginner-friendly project idea, or just want to say hello, feel free to reach out.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <span class="contact-item-label">Email</span>
+                <div class="email-row">
+                  <a href="mailto:darshana.rajkumar@example.com" class="contact-item-value" id="emailText">
+                    darshana.rajkumar@example.com
+                  </a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-label">Institution</span>
+                <span class="contact-item-value">VSB Engineering College</span>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-label">Profiles</span>
+                <div class="social-links">
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+                  <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nameInput">Your Name</label>
+              <input type="text" id="nameInput" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="emailInput">Your Email</label>
+              <input type="email" id="emailInput" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <textarea id="messageInput" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-monogram small">DR</span>
+        <span>Darshana Rajkumar</span>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="currentYear"></span> Darshana Rajkumar. Built with clean code &amp; hosted on GitHub Pages.
+      </p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
